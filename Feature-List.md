@@ -21,6 +21,9 @@ PinItUp is an idea board for people to organize thoughts, ideas, and art into ca
 - User can delete their boards
 - User can view boards
 
+## 4. Search
+- User can search for pins/boards/users by name, description, or username
+
 ## Bonus
 
 ### 4. Comments (Create, Delete)
