@@ -1,0 +1,5 @@
+![PintrestClone-Home Page](https://github.com/darocket34/PinItUp/assets/130183749/3e2f7213-90ce-4377-8f0a-06d314a9aa10)
+![PintrestClone-Profile](https://github.com/darocket34/PinItUp/assets/130183749/1af424d3-ff2a-4dc5-9dd4-2a7b27079ca8)
+![PintrestClone-New Pin form](https://github.com/darocket34/PinItUp/assets/130183749/cdff841a-f5f1-46b9-a5b9-41c8fce763b4)
+![PintrestClone-Detailed pin view](https://github.com/darocket34/PinItUp/assets/130183749/df2dbbca-ba1b-40ae-864b-a3427b24e8bd)
+![PintrestClone-Bonus-Messaging](https://github.com/darocket34/PinItUp/assets/130183749/e0843bfb-f19a-4e9b-8aaa-fcc3739bb730)
