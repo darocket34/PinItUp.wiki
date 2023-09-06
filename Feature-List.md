@@ -24,12 +24,15 @@ PinItUp is an idea board for people to organize thoughts, ideas, and art into ca
 ## 4. Search
 - User can search for pins/boards/users by name, description, or username
 
-## Bonus
-
-### 4. Comments (Create, Delete)
+### 5. Comments (Create, Delete)
 - User can comment on pins
 - User can delete their own comments on pins
+
+## Bonus
 
 ### 5. Followers
 - User can follow other users
 - User can unfollow other users
+
+### 7. Dark Mode
+- User can change the them to dark mode
