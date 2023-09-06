@@ -83,13 +83,23 @@
   - I can explore and interact with boards created by other users.
   - So that I can discover and engage with interesting ideas and content.
 
-# **Bonus**
+## **Search**
+
+**Search for Pins/Boards/Users**
+
+- As a user, I want to search for pins, boards, and users by name, description, or username.
+- When I'm on the search page:
+  - I can enter search criteria and see the results matching my preferences.
+  - So that I can quickly find specific content and users on PinItUp.
 
 ## **Comments (Create, Delete)**
+
 - As a user, I want to be able to comment on pins shared by others.
 - When I'm on the pin details page:
   - I can write and submit comments on the selected pin.
   - So that I can engage in discussions and provide feedback on the content.
+
+# **Bonus**
 
 ## **Followers**
 
@@ -104,3 +114,12 @@
 - When I'm on a user's profile page:
   - I can click on the unfollow button to stop following that user.
   - So that I can manage my list of followed users and control my feed.
+
+## **Dark Mode**
+
+**Switch to Dark Mode**
+
+- As a user, I want to be able to switch the theme to dark mode.
+- When I'm on any page:
+  - I can toggle the theme to dark mode for a better viewing experience in low-light conditions.
+  - So that I can use PinItUp comfortably in different lighting environments.
